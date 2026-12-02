@@ -1,1 +1,2 @@
 Week 7 notes
+git tracks changes to files
