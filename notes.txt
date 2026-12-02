@@ -1,2 +1,3 @@
 Week 7 notes
 git tracks changes to files
+A commit is a saved snapshot
